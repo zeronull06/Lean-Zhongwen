@@ -1,0 +1,46 @@
+body {
+    background-color: #fafaf8;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    color: #c8392b;
+    font-size: 28px;
+    margin-bottom: 4px;
+}
+h2 {
+    color: #8a8a8a;
+    font-size: 14px;
+    font-weight: normal;
+    margin-top: 0;
+}
+.card-box {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+.btn-main {
+    background: #c8392b;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 16px;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+}
+.progress-bar-bg {
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    height: 8px;
+    width: 100%;
+    margin: 12px 0;
+}
+.progress-bar-fill {
+    background-color: #c8392b;
+    border-radius: 10px;
+    height: 8px;
+    width: 30%;
+}
